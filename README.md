@@ -1,95 +1,77 @@
-<h1 align="center">안녕하세요! 👋 大家好！</h1>
-<h3 align="center">Junyoung Choi (최준영 · 崔埈暎)</h3>
+<h1 align="center">안녕하세요, 최준영입니다 👋 大家好！</h1>
 
 <p align="center">
-  <b>Junyoung Choi (최준영 / 崔埈暎)</b>의 GitHub 프로필입니다.<br>
-  这里是 <b>Junyoung Choi（崔埈暎 / 최준영）</b> 的 GitHub 主页。
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=F5A623&background=00000000&center=true&vCenter=true&width=600&lines=%EB%9F%AC%EC%8B%9C%EC%95%84%EC%96%B4%EC%99%80+%EC%A4%91%EA%B5%AD%EC%96%B4%EB%A5%BC+%EA%B3%B5%EB%B6%80%ED%95%98%EB%8A%94+%EB%8C%80%ED%95%99%EC%83%9D;%E5%AD%A6%E4%B9%A0%E4%BF%84%E8%AF%AD%E5%92%8C%E4%B8%AD%E6%96%87%E7%9A%84%E5%A4%A7%E5%AD%A6%E7%94%9F;%EA%BE%B8%EC%A4%80%ED%95%A8%EC%9D%B4+%EA%B2%B0%EA%B5%AD+%ED%81%B0+%EA%B2%B0%EA%B3%BC%EB%A5%BC+%EB%A7%8C%EB%93%A0%EB%8B%A4+-+%E6%B0%B4%E6%BB%B4%E7%9F%B3%E7%A9%BF" />
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=B5651D&background=00000000&center=true&vCenter=true&width=600&lines=%EB%9F%AC%EC%8B%9C%EC%95%84%EC%96%B4%EC%99%80+%EC%A4%91%EA%B5%AD%EC%96%B4%EB%A5%BC+%EA%B3%B5%EB%B6%80%ED%95%98%EB%8A%94+%EB%8C%80%ED%95%99%EC%83%9D;%E5%AD%A6%E4%B9%A0%E4%BF%84%E8%AF%AD%E5%92%8C%E4%B8%AD%E6%96%87%E7%9A%84%E5%A4%A7%E5%AD%A6%E7%94%9F;%EA%BE%B8%EC%A4%80%ED%95%A8%EC%9D%B4+%EA%B2%B0%EA%B5%AD+%ED%81%B0+%EA%B2%B0%EA%B3%BC%EB%A5%BC+%EB%A7%8C%EB%93%A0%EB%8B%A4+-+%E6%B0%B4%E6%BB%B4%E7%9F%B3%E7%A9%BF" />
-  </picture>
+  <b>Junyoung Choi · 崔埈暎</b><br>
+  중국어와 러시아어를 배우고, 배운 언어로 직접 쓸 수 있는 서비스를 만듭니다.<br>
+  学习中文和俄语，并把所学的语言做成真正能用的产品。
 </p>
 
 ---
 
-## 📑 목차 / 目录
+## 🙋‍♂️ 소개 / 关于我
 
-- [🙋‍♂️ 저는 / 关于我](#about)
-- [🌟 관심사 / 兴趣爱好](#interests)
-- [🎓 전공 / 专业](#major)
-- [🛠️ 사용 언어 / 使用语言](#skills)
-- [📫 연락처 / 联系方式](#contact)
-
----
-
-<a id="about"></a>
-
-## 🙋‍♂️ 저는 / 关于我
-
-- 🎓 **경기대학교 (京畿大学)** 러시아어문학전공 3학년 재학 중  
-  就读于 **京畿大学** 俄语专业 大三
-- 📚 **중어중문학전공 (中语中文学专业)**을 복수전공하고 있습니다.  
-  同时辅修（双专业）**中国语言文学专业**。
-- 🇷🇺🇨🇳 러시아어와 중국어를 함께 공부하며, 두 언어와 문화에 큰 관심을 가지고 있습니다.  
-  同时学习俄语和中文，对两种语言和文化都非常感兴趣。
-- 💻 새로운 것을 배우고 기록하는 것을 좋아합니다.  
-  喜欢学习新事物并记录下来。
+- 🎓 경기대학교 러시아어문학전공 3학년, 중어중문학전공 복수전공  
+  京畿大学俄语语言文学专业大三，双专业为中国语言文学
+- 📜 HSK 5급 합격 / 已通过 HSK 五级
+- 🚢 중국어와 러시아어를 살릴 수 있는 물류 실무에 관심이 있습니다.  
+  希望从事能发挥中文和俄语特长的物流工作
 
 ---
 
-<a id="interests"></a>
+## 🚀 대표 프로젝트 / 代表项目
 
-## 🌟 관심사 / 兴趣爱好
+### 1. errornote-hsk · 중국어 전공생을 위한 HSK 학습 사이트
 
-### 🎬 중국 드라마 / 中国电视剧
-- 다양한 장르의 중국 드라마를 즐겨 봅니다. (역사극, 로맨스, 무협 등)  
-  喜欢看各种类型的中国电视剧，比如古装剧、爱情剧、武侠剧等。
-- 드라마를 통해 중국어와 중국 문화를 함께 공부하고 있습니다.  
-  通过电视剧学习中文和了解中国文化。
+[사이트 열기](https://errornote-hsk.vercel.app) · [코드 보기](https://github.com/JunyoungChoi0115/errornote-hsk)
 
-### 📖 사자성어 / 成语
-- 중국의 사자성어(成语)를 공부하며 그 안에 담긴 유래와 지혜를 탐구하는 것을 좋아합니다.  
-  喜欢学习中国的成语，探索成语背后的典故和智慧。
-- 즐겨 찾는 사자성어 몇 가지:  
-  几个我很喜欢的成语：
-  | 성어 (成语) | 뜻 (含义) |
-  |:---:|:---|
-  | 塞翁失马 | 새옹지마 — 화가 복이 될 수도 있다는 뜻 |
-  | 画蛇添足 | 화사첨족 — 쓸데없는 짓을 덧붙이다 |
-  | 水滴石穿 | 수적석천 — 꾸준함이 결국 큰 결과를 만든다 |
+직접 운영하던 HSK 연습 사이트를 교수님의 중국어 오류 교정 서비스 [errornote.ai](https://github.com/Doojinlab/errornote.ai)와 합쳤습니다.
 
----
+- 듣기·독해·빈칸·어순·보어 등 25개 유형, 1,000문항 이상의 문제은행
+- 신조어 401개, 사자성어 100개, 문법 노트
+- 수업 과제 배포와 채점, 교수자 화면, 문제 오류 신고
+- **맡은 일:** 통합 기획, 학습 콘텐츠 구성, 화면 구성, 배포와 운영
 
-<a id="major"></a>
+`Next.js` `TypeScript` `Supabase` `Vercel`
 
-## 🎓 전공 / 专业
+> 把自己运营的 HSK 练习网站与教授的 errornote.ai 整合而成的中文学习平台。
 
-| 구분 (类别) | 전공명 (专业名称) |
-|:---:|:---|
-| 주전공 (主修) | 러시아어문학전공 (俄语言文学专业) |
-| 복수전공 (双专业) | 중어중문학전공 (中国语言文学专业) |
+### 2. 中国人生游戏 · 중국 인생 게임
 
----
+[게임 하기](https://china-life-game-hsk-100.vercel.app) · [코드 보기](https://github.com/JunyoungChoi0115/china-life-game)
 
-<a id="skills"></a>
+선택에 따라 인생이 달라지는 게임입니다. 북위 궁궐, 당나라 장안, 2000년대 이후 베이징을 배경으로 중국의 역사와 사회를 체험합니다.
 
-## 🛠️ 사용 언어 / 使用语言
+- 한국어, 한·중 병기, 중국어로 플레이
+- 게임 속 중국어 표현을 모아 보는 단어장
+- 실사와 2D, 두 가지 화풍
+- **맡은 일:** 기획, 이야기와 인물 설정, 사건 집필과 검토, 그림 제작
 
-<p align="center">
-  <img src="https://img.shields.io/badge/%ED%95%9C%EA%B5%AD%EC%96%B4-%E9%9F%A9%E8%AF%AD-CD2E3A?style=for-the-badge" alt="한국어" />
-  <img src="https://img.shields.io/badge/%E4%B8%AD%E6%96%87-%EC%A4%91%EA%B5%AD%EC%96%B4-DE2910?style=for-the-badge" alt="中文" />
-  <img src="https://img.shields.io/badge/%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9%20%D1%8F%D0%B7%D1%8B%D0%BA-%EB%9F%AC%EC%8B%9C%EC%95%84%EC%96%B4-0039A6?style=for-the-badge" alt="Русский язык" />
-</p>
+`JavaScript` `Next.js` `Supabase` `Vercel`
+
+> 以北魏宫廷、唐代长安和现代北京为背景的人生选择游戏，支持韩文和中文。
 
 ---
 
-<a id="contact"></a>
+## 🧩 그 밖의 작업 / 其他作品
+
+| 프로젝트 | 설명 |
+|:---|:---|
+| [Report-Lab](https://github.com/JunyoungChoi0115/Report-Lab) | AI와 대화하며 보고서 주제와 목차를 잡는 웹앱 |
+| [china-quiz](https://github.com/JunyoungChoi0115/china-quiz) | 중국문화 상식 퀴즈 |
+
+---
+
+## 🛠️ 만드는 방식 / 创作方式
+
+기획, 중국어 콘텐츠, 검토와 운영은 제가 맡고, 코드 작성에는 Claude 등 생성형 AI를 활용합니다.  
+策划、中文内容、审核和运营由我负责，代码编写借助 Claude 等生成式 AI。
+
+---
+
+## 🌟 좋아하는 것 / 兴趣
+
+중국 드라마와 사자성어를 좋아합니다. 가장 좋아하는 말 중 하나는 **水滴石穿**(수적석천), 꾸준함이 결국 큰 결과를 만든다는 뜻입니다.
 
 ## 📫 연락처 / 联系方式
 
-- GitHub: [@motato0406](https://github.com/motato0406)
-
-<p align="center">감사합니다! / 谢谢观看！</p>
+GitHub [@JunyoungChoi0115](https://github.com/JunyoungChoi0115)
